@@ -64,11 +64,17 @@ Translator 身份组的工作是翻译 Wiki 中的文章。
 翻译流程的几个关键点是：
 
 - 翻译的 Pull request 是由自己的仓库到组织的仓库，当我们在组织内 Review 完成这篇翻译后，再从组织仓库 Pull request 到 ppy 仓库。
+
 这是为了将中文和其他的语言的翻译 PR 分开，互不干扰，以及自由地使用中文进行评论。
+
 - 接下一篇翻译任务时，请在组织内新建一个对应的分支，这篇翻译的 Pull request 的目标分支请设置为这个分支。
+
 因为一篇文章对应于一个分支，翻译完成后我们会将组织中的这个分支 Pull request 到 ppy 仓库。
+
 （TODO: 关于权限的说明。）
+
 - 翻译之前，请文件夹中复制一份 `en.md` 文件，并改名为 `zh.md`，并作为第一个 Commit（Commit 信息为 `init zh.md`）。
+
 这是为了方便以后 Review 的时候可以直接对照原文，例如：
 
 ![files changed](http://wx3.sinaimg.cn/large/006fVPCvly1fkcdzfxfcej30c303aglo.jpg)
