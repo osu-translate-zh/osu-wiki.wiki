@@ -1,14 +1,12 @@
 # osu 中文翻译指南
 
-<a href="https://discord.gg/Gud9s9z">
-  <img src="https://discordapp.com/api/guilds/281826842657161216/widget.png?style=banner2"/>
-</a>
+![[Discord链接](https://discord.gg/Gud9s9z)](https://discordapp.com/api/guilds/281826842657161216/widget.png?style=banner2)
 
 ## 组织介绍
 
 ![shield](https://img.shields.io/badge/organization-osu!translate%20zh-blue.svg?style=flat-square)
 
-osu-translate-zh（osu! 中文翻译组织）是由玩家自发参与和贡献的翻译组织，负责 osu! 官方中文翻译工作。
+osu-translate-zh（osu!中文翻译组织）是由玩家自发参与和贡献的翻译组织，负责 osu! 官方中文翻译工作。
 
 翻译的内容包括 `osu!lazer`，`osu-web` 和 `osu-wiki`。其中：
 
@@ -16,19 +14,21 @@ osu-translate-zh（osu! 中文翻译组织）是由玩家自发参与和贡献�
 - `osu-web` 目前官网页面的翻译与开发进度保持一致，会以每个月补丁的形式增加新的翻译或者修订已有的翻译。
 - `osu-wiki` 是翻译工作的重点，Wiki 中有大量新增的内容和大量过时的内容需要翻译，精简，修订和补充。
 
-翻译的语言包括简体中文（zh-cn），繁体中文（zh-hk 和 zh-tw），其中也包括粤语（zh-yue）。
+翻译的语言包括简体中文（zh），繁体中文（zh-tw），其中也包括粤语（zh-hk）。
 
-翻译组织的大部分成员来自中国大陆，简体中文的翻译是最先进行的。
+翻译组织的大部分成员来自大陆，因此简体中文的翻译是最先进行的。
 
-简体中文的文章会用工具转换为繁体，再通过人工审阅的方式修订最终的翻译。
+~~在繁体中文负责人被提名前，简体中文的文章会用工具转换为繁体，再通过人工审阅的方式修订最终的翻译。~~
 
 粤语相关的翻译问题正在讨论中。
 
-为了相互交流和协作，翻译出高质量的内容，我们成立了 osu! 中文翻译组织。
+*****
+
+为了相互交流和协作，翻译出高质量的内容，我们成立了 osu!中文翻译组织。
 
 我们希望能提供和谐的讨论环境，准确和恰当的翻译参考，高效率地进行翻译工作。
 
-osu! 中文翻译组织欢迎**任何人**参加到翻译工作中，特别是有 Wiki 翻译经验或者对 osu! 有相当程度的了解的玩家。
+osu!中文翻译组织 欢迎**任何人**参加到翻译工作中，特别是有 Wiki 翻译经验或者对 osu! 有相当程度的了解的玩家。
 
 如果你没有这方面的特长，请不用担心，你也可以加入我们贡献一份的微薄之力，我们会安排合适你的相对轻松的工作。
 
@@ -38,11 +38,12 @@ osu! 中文翻译组织欢迎**任何人**参加到翻译工作中，特别是�
 
 - 创建了自己的 Github 账号。（**必须**）
 - 理解 Github 的工作流（Workflow）。
-- 电脑上安装了 Git。
-- 会使用 `git commit`，`git fetch`，`git checkout` 这些常用命令。
+- 电脑上安装了 Git 。（**非必须**）
+  - 会使用 `git commit`，`git fetch`，`git checkout` 这些常用命令。
 
 如果没有的话，请参阅下面的链接，一步步学习如何使用 Git 和 Github。
 
+<!-- git-scm book和廖雪峰博客 -->
 (TODO: some urls)
 
 虽然它们看起来很高大上，甚至很复杂，但是学习它们带来的收益是巨大的，可以给极大的效率提高工作效率。
@@ -55,7 +56,7 @@ Reviewer 身份组的工作是审阅别人的翻译，留下自己的意见和�
 
 在 PR 中点击某个特定的 Commit 或者点击 `Filed changes`，即可看到相关的修改。
 
-鼠标移动到某行上，行首会出现一个`加号`，点击`加号`即可输入自己的评论（Comment）。
+鼠标移动到某行上，直接点击即可输入自己的评论（Comment）。
 
 输入后请点击 `start review` 或 `add review comment`。
 
@@ -76,9 +77,10 @@ Translator 身份组的工作是翻译 Wiki 中的文章。
 因为一篇文章对应于一个分支，翻译完成后我们会将组织中的这个分支 Pull request 到 ppy 仓库。
 （TODO: 关于权限的说明。）
 
-- 翻译之前，请文件夹中复制一份 `en.md` 文件，并改名为 `zh.md`，并作为第一个 Commit（Commit 信息为 `init zh.md`）。
+- 翻译之前，请文件夹中复制一份 `en.md` 文件，并改名为 `zh.md`，并作为第一个 Commit（Commit 信息为 `zh: Init translation`）。
 这是为了方便以后 Review 的时候可以直接对照原文，例如：
 
+<!-- 改用github的图床 -->
 ![files changed](https://wx3.sinaimg.cn/large/006fVPCvly1fkcdzfxfcej30c303aglo.jpg)
 
 比如，你想翻译 `Guides` 页面，需要先在组织中建立一个 `zh-guides` 分支，然后 Fetch 组织仓库，新建一个本地分支，翻译文章，最后 Push 到自己的仓库中，Pull request 到组织仓库中。
