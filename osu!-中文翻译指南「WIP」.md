@@ -1,8 +1,12 @@
 # osu 中文翻译指南
 
-(TODO: discord invite url, some banners)
+<a href="https://discord.gg/Gud9s9z">
+  <img src="https://discordapp.com/api/guilds/281826842657161216/widget.png?style=banner2"/>
+</a>
 
 ## 组织介绍
+
+![shield](https://img.shields.io/badge/organization-osu!translate%20zh-blue.svg?style=flat-square)
 
 osu-translate-zh（osu! 中文翻译组织）是由玩家自发参与和贡献的翻译组织，负责 osu! 官方中文翻译工作。
 
@@ -70,14 +74,12 @@ Translator 身份组的工作是翻译 Wiki 中的文章。
 - 接下一篇翻译任务时，请在组织内新建一个对应的分支，这篇翻译的 Pull request 的目标分支请设置为这个分支。
 
 因为一篇文章对应于一个分支，翻译完成后我们会将组织中的这个分支 Pull request 到 ppy 仓库。
-
 （TODO: 关于权限的说明。）
 
 - 翻译之前，请文件夹中复制一份 `en.md` 文件，并改名为 `zh.md`，并作为第一个 Commit（Commit 信息为 `init zh.md`）。
-
 这是为了方便以后 Review 的时候可以直接对照原文，例如：
 
-![files changed](http://wx3.sinaimg.cn/large/006fVPCvly1fkcdzfxfcej30c303aglo.jpg)
+![files changed](https://wx3.sinaimg.cn/large/006fVPCvly1fkcdzfxfcej30c303aglo.jpg)
 
 比如，你想翻译 `Guides` 页面，需要先在组织中建立一个 `zh-guides` 分支，然后 Fetch 组织仓库，新建一个本地分支，翻译文章，最后 Push 到自己的仓库中，Pull request 到组织仓库中。
 
@@ -125,7 +127,7 @@ git push -u origin zh-guides
 
 ### 规则 Rules
 
-### 文章风格 ASG
+### 文章风格指南 ASG
 
 ASG 由 [@kj415j45](https://github.com/kj415j45) 负责翻译。目前 en 版本尚未完成，中文翻译正在进行中。
 
